@@ -8,11 +8,17 @@
 
 ![Banner com gráfico de barras](grafico.svg)
 
+## hacker
+
+![Banner de editor hexadecimal](hacker.svg)
+
+Os bytes são de verdade: `41 5A 41 4B 41 4D 49` é AZAKAMI em hexadecimal.
+
 ## Como trocar
 
 1. Abra [o texto do perfil para editar](https://github.com/Azakami-Dev/Azakami-Dev/edit/main/README.md).
-2. No começo, ache `banners/teclado.svg`.
-3. Troque só a palavra `teclado` por `grafico`, ou o contrário.
+2. No começo, ache o nome do banner atual, como `banners/teclado.svg`.
+3. Troque só a palavra `teclado` pelo nome de outro banner: `grafico` ou `hacker`.
 4. Clique em **Commit changes** e confirme.
 
 ## Como colocar um banner novo
