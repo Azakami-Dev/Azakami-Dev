@@ -25,6 +25,10 @@ Os bytes são de verdade: `41 5A 41 4B 41 4D 49` é AZAKAMI em hexadecimal.
 3. Troque só a palavra `teclado` pelo nome de outro banner: `dark`, `hacker` ou `grafico`.
 4. Clique em **Commit changes** e confirme.
 
+## Como trocar os botões
+
+No texto do perfil, os botões começam com `assets/dark-`. Para voltar aos coloridos, troque `dark-` por `tecla-` nos três.
+
 ## Como colocar um banner novo
 
 1. Nesta pasta, clique em **Add file** e depois em **Upload files**.
