@@ -1,8 +1,12 @@
-<img src="assets/banner.svg" alt="Azakami, desenvolvedor de software. Ferramentas desktop para Windows e jogos." width="100%">
+<img src="assets/banner.svg" alt="Azakami. Programas para Windows e jogos." width="100%">
 
 Transformo problema de jogador em programa instalável: interface, regra de negócio, instalador e atualização automática. Desenvolvo com apoio de IA, do protótipo à versão distribuída.
 
-[Projetos](#black-crow-farm-calc) · [Tecnologias](#tecnologias) · [Contato](#contato)
+<p>
+<a href="#black-crow-farm-calc"><img src="assets/tecla-projetos.svg" alt="Projetos" height="44"></a>
+<a href="#tecnologias"><img src="assets/tecla-tecnologias.svg" alt="Tecnologias" height="44"></a>
+<a href="#contato"><img src="assets/tecla-contato.svg" alt="Contato" height="44"></a>
+</p>
 
 ---
 
