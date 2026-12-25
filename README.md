@@ -1,4 +1,5 @@
-<img src="assets/banner-teclado.svg" alt="Azakami. Programas para Windows e jogos." width="100%">
+<!-- Para trocar o banner, mude so o nome abaixo: teclado ou grafico -->
+<img src="banners/teclado.svg" alt="Azakami. Programas para Windows e jogos." width="100%">
 
 Transformo problema de jogador em programa instalável: interface, regra de negócio, instalador e atualização automática. Desenvolvo com apoio de IA, do protótipo à versão distribuída.
 
