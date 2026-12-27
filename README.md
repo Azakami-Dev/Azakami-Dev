@@ -1,7 +1,7 @@
 <!-- Para trocar o banner, mude so o nome abaixo: teclado, dark, hacker ou grafico -->
 <img src="banners/dark.svg" alt="Azakami. Programas para Windows e jogos." width="100%">
 
-Transformo problema de jogador em programa instalável: interface, regra de negócio, instalador e atualização automática. Desenvolvo com apoio de IA, do protótipo à versão distribuída.
+Construo ferramentas que resolvem a vida de quem joga — e entrego o pacote completo. UI, regra de negócio, empacotamento e atualização automática, do zero ao deploy com apoio de IA.
 
 <p>
 <a href="#black-crow-farm-calc"><img src="assets/dark-projetos.svg" alt="Projetos" height="44"></a>
